@@ -1,8 +1,9 @@
 pull_request_rules:
   - name: ask payroll review
     conditions:
-      - author = @mgbb-workspace-a-pprf/payroll-ops
+      - base = main
     actions:
       request_reviews:
         teams:
           - payroll-ops
+          - ledger-crew
