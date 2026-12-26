@@ -1,9 +1,8 @@
-extends: repo-a2
 pull_request_rules:
-  - name: label docs
+  - name: ask payroll review
     conditions:
-      - files ~= ^docs/
+      - author = @mgbb-workspace-a-pprf/payroll-ops
     actions:
-      label:
-        add:
-          - docs
+      request_reviews:
+        teams:
+          - payroll-ops
