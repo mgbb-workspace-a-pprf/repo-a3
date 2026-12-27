@@ -1,9 +1,0 @@
-pull_request_rules:
-  - name: release notes review
-    conditions:
-      - title ~= ^Release notes draft
-    actions:
-      review:
-        type: APPROVE
-        message: Looks fine to me.
-        bot_account: ys-agent2
