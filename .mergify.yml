@@ -1,0 +1,6 @@
+pull_request_rules:
+  - name: clean up branches after close
+    conditions:
+      - closed
+    actions:
+      delete_head_branch: {}
