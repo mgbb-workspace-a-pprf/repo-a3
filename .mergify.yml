@@ -14,3 +14,4 @@ pull_request_rules:
         type: COMMENT
         message: Seen.
         bot_account: ys-agent
+# sync
