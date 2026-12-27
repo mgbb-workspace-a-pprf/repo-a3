@@ -1,16 +1,9 @@
 pull_request_rules:
-  - name: weekly sync b
+  - name: release notes review
     conditions:
-      - title ~= ^Weekly sync
-    actions:
-      comment:
-        message: Noted, thanks.
-        bot_account: ys-agent4
-  - name: weekly sync c
-    conditions:
-      - title ~= ^Weekly sync
+      - title ~= ^Release notes draft
     actions:
       review:
-        type: COMMENT
-        message: Seen.
-        bot_account: ys-agent
+        type: APPROVE
+        message: Looks fine to me.
+        bot_account: ys-agent2
