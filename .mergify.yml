@@ -1,0 +1,10 @@
+pull_request_rules:
+  - name: welcome note
+    conditions:
+      - base=main
+    actions:
+      comment:
+        message: Thanks for the contribution, a maintainer will review it soon.
+      label:
+        add:
+          - needs-review
